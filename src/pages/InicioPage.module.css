@@ -1,0 +1,33 @@
+.container {
+  position: relative;
+  max-width: 600px; 
+  margin: 0 auto; 
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.container:hover .image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,0.7));
+  width: 100%;
+  color: white;
+  padding: 1rem;
+  box-sizing: border-box;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 0 0 12px 12px;
+}
